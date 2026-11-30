@@ -8,7 +8,9 @@ import Home from "./Home.jsx";
 
 // 할 일 노트 — 테마를 기억하고, 주소에 맞는 페이지를 고릅니다(로그인 정보는 AuthProvider가)
 function App() {
-  const [theme, setTheme] = useState("light"); // 밝게(light) · 어둡게(dark)
+  console.log("render","App");
+  // const [theme, setTheme] = useState("light"); // 밝게(light) · 어둡게(dark)
+  const [theme, setTheme] = useState("dark"); // 밝게(light) · 어둡게(dark)
 
   function toggleTheme() {
     setTheme(theme === "light" ? "dark" : "light");
